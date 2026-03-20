@@ -6,9 +6,9 @@
     "apps/*"
   ],
   "scripts": {
-    "dev:admin": "npm run dev -w @qs/admin",
-    "dev:store": "npm run dev -w @qs/store",
-    "build": "npm run build --workspaces --if-present",
+    "dev:admin": "node init && npm run dev -w @qs/admin",
+    "dev:store": "node init && npm run dev -w @qs/store",
+    "build": "node init && npm run build --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present",
     "seed:admin": "node scripts/seed-admin.mjs",
     "supabase:start": "supabase start",
